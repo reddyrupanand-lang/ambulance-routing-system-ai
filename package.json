@@ -1,0 +1,11 @@
+{
+  "name": "smart-ambulance-route-system",
+  "version": "1.0.0",
+  "description": "Smart Ambulance Route System - AI-Assisted Dynamic Emergency Routing Web Application",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd server && npm run build && cd ../client && npm run build",
+    "start": "cd server && npm run start"
+  }
+}
